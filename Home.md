@@ -1,7 +1,7 @@
 Welcome to the wiki of Moneytor !
 
 This wiki contains **a guide** to explain in detail the features of this program : 
-- [User's guide to get started](User's guide to get started)
+- [User's guide to get started](https://github.com/charlottesarter/moneytor/wiki/User's-guide-to-get-started)
 
 ## About      
                                                                                          
