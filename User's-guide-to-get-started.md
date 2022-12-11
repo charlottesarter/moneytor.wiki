@@ -24,14 +24,14 @@ On the welcome page of MONEYTOR, you can either log in to see your data, or crea
 
 On the Log in page, you have to enter your username and the corresponding password. 
 
-<img src="https://user-images.githubusercontent.com/92582521/206910137-86e20aaa-fa0e-4c39-be81-8adb049ee85d.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206910137-86e20aaa-fa0e-4c39-be81-8adb049ee85d.png" width=45% height=45%>
 
 2) Register
 
 On the Register page, you have to create username and a password. 
 You also have to select your prefered currency: all of your visualization will be displayed in that currency.
 
-<img src="https://user-images.githubusercontent.com/92582521/206910343-fa02d618-1440-44a2-9c00-e31abc5e8244.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206910343-fa02d618-1440-44a2-9c00-e31abc5e8244.png" width=40% height=40%>
 
 3) Add an expense
 
