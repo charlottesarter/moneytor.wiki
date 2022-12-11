@@ -18,7 +18,7 @@ pip install <dependency_name>
 
 On the welcome page of MONEYTOR, you can either log in to see your data, or create a new accont if you don't have one yet.
 
-<img src="https://user-images.githubusercontent.com/92582521/206910052-04777571-81f9-4476-a80a-a4aaf812e733.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206910052-04777571-81f9-4476-a80a-a4aaf812e733.png" width=20% height=20%>
 
 1) Log In
 
