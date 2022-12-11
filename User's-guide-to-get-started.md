@@ -37,7 +37,7 @@ You also have to select your prefered currency: all of your visualization will b
 
 As soon as you are log in, you arrive on the Home page of the application. Here, you can create add a new transaction to your data.
 
-<img src="https://user-images.githubusercontent.com/92582521/206910620-e2df8330-9d97-4de0-a1a1-2ac5aeea867f.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206910620-e2df8330-9d97-4de0-a1a1-2ac5aeea867f.png" width=70% height=70%>
 
 4) Visualize the key information of your projects
 
@@ -48,19 +48,19 @@ On the Project page, you can see the key information sorted by projects:
 
 > All of that amounts are displayed in the prefered currency of the logged user
 
-<img src="https://user-images.githubusercontent.com/92582521/206910813-ac927bf3-1191-4280-a1d7-ef1e701a2bc2.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206910813-ac927bf3-1191-4280-a1d7-ef1e701a2bc2.png" width=70% height=70%>
 
 5) Visualize your data
 
 On the Visualize page, you can display plots to analyse your transactions. You can also apply filters to modify some parameters of the plots.
 
-<img src="https://user-images.githubusercontent.com/92582521/206910919-fba54b1f-9d9a-4206-89b1-2c0251359531.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206910919-fba54b1f-9d9a-4206-89b1-2c0251359531.png" width=70% height=70%>
 
 6) About MONEYTOR
 
 On the About page, you can read some information about our super application :)
 
-<img src="https://user-images.githubusercontent.com/92582521/206911087-7744188f-92dc-4415-a16d-564b5991be40.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/92582521/206911087-7744188f-92dc-4415-a16d-564b5991be40.png" width=70% height=70%>
 
 7) Exit the application
 
