@@ -11,7 +11,7 @@ This user's guide will help you install the software and get to grips with the a
 To install the dependencies, you can use *pip*
 
 ```bash
-> pip install <dependency_name>
+pip install <dependency_name>
 ```
 
 ## Implemented features
@@ -20,7 +20,6 @@ To install the dependencies, you can use *pip*
 
 
 2) 
-```
 
 3) 
 
