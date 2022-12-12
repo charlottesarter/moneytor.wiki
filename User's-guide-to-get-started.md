@@ -35,7 +35,7 @@ You also have to select your prefered currency: all of your visualization will b
 
 3) Add an expense
 
-As soon as you are log in, you arrive on the Home page of the application. Here, you can create add a new transaction to your data.
+As soon as you log in, you arrive on the Home page of the application. Here, you can create add a new transaction to your data.
 
 <img src="https://user-images.githubusercontent.com/92582521/206910620-e2df8330-9d97-4de0-a1a1-2ac5aeea867f.png" width=70% height=70%>
 
